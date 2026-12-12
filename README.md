@@ -1,1 +1,2 @@
-# my-ai-portfolio
+#name:kalaichelvan.A
+#Dept:Ece
