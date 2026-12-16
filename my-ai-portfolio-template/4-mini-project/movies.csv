@@ -1,0 +1,201 @@
+movie_id,title,language,genres,year,rating,plot
+M0001,Last Promise,Malayalam,Fantasy|Thriller,1991,7.9,A musician searches for inspiration and discovers an unexpected connection.
+M0002,Wild Kingdom,Bengali,Action,1990,5.3,A village comes together when an unexpected event threatens its peaceful life.
+M0003,Final Promise,Telugu,Fantasy|Musical|Horror,1985,8.4,A family faces unexpected challenges while trying to protect its long-held traditions.
+M0004,Blue Path,Malayalam,Sci-Fi|Crime,1991,4.5,An unlikely group joins forces to solve a mystery in their small town.
+M0005,Lost Destiny,Malayalam,Musical,2019,4.7,A musician searches for inspiration and discovers an unexpected connection.
+M0006,Brave Kingdom,Malayalam,Sci-Fi|Comedy,1987,7.8,A traveller returns home and must make peace with a difficult chapter of the past.
+M0007,Eternal Kingdom,Telugu,Animation,2002,6.6,A group of friends sets out to protect a natural landmark from being destroyed.
+M0008,Lost Signal,Kannada,Sci-Fi|Horror,2026,4.4,A team prepares for an important competition while overcoming personal setbacks.
+M0009,Broken City,Telugu,Musical|Animation,2002,9.7,A team prepares for an important competition while overcoming personal setbacks.
+M0010,Wild Legacy,Kannada,Fantasy,1987,8.7,Two people from different worlds form a friendship that transforms their communities.
+M0011,Crimson Kingdom,Telugu,Sci-Fi|History,2010,9.1,A team prepares for an important competition while overcoming personal setbacks.
+M0012,Shadow Dream,Malayalam,Fantasy|Horror,2022,6.5,"An ambitious artist learns the value of trust, patience, and second chances."
+M0013,Brave Destiny,Telugu,War|History,1990,8.4,A group of friends sets out to protect a natural landmark from being destroyed.
+M0014,Last Dream,English,Comedy|Animation|War,2023,9.8,A village comes together when an unexpected event threatens its peaceful life.
+M0015,Crimson City,Tamil,Sports,2002,8.5,A detective follows a series of clues to reveal the truth behind a puzzling case.
+M0016,Last Storm,Bengali,Musical|Action,2001,9.6,A traveller returns home and must make peace with a difficult chapter of the past.
+M0017,Broken Warrior,Hindi,War|Sci-Fi,1994,6.2,A family faces unexpected challenges while trying to protect its long-held traditions.
+M0018,Wild Warrior,Tamil,History|Action,1992,9.4,A musician searches for inspiration and discovers an unexpected connection.
+M0019,Eternal Legacy,Tamil,Comedy|Sports,2016,8.7,A traveller returns home and must make peace with a difficult chapter of the past.
+M0020,Wild Dream,English,Sports|Mystery|Horror,2018,9.1,Two people from different worlds form a friendship that transforms their communities.
+M0021,Rising City,Telugu,Animation|Family,2013,9.2,"A future society must find a way to balance technology, freedom, and humanity."
+M0022,Last Legacy,Telugu,Crime,1986,7.4,A talented outsider works hard to achieve a dream against difficult odds.
+M0023,Shining Legacy,Tamil,Drama,1999,4.4,A determined young person uncovers a secret that changes the course of their life.
+M0024,Distant Kingdom,Telugu,History|Sci-Fi,2019,4.8,A musician searches for inspiration and discovers an unexpected connection.
+M0025,Shining Season,Marathi,History|Documentary,1997,4.5,A team prepares for an important competition while overcoming personal setbacks.
+M0026,Blue Destiny,Bengali,Musical|Drama|Romance,1988,6.3,A detective follows a series of clues to reveal the truth behind a puzzling case.
+M0027,Rising River,Marathi,Documentary|Mystery,2002,6.7,A group of friends sets out to protect a natural landmark from being destroyed.
+M0028,Hidden Memory,Hindi,Sports,1985,9.6,A musician searches for inspiration and discovers an unexpected connection.
+M0029,Forgotten Signal,Bengali,History|Sci-Fi|Animation,1988,5.0,A determined young person uncovers a secret that changes the course of their life.
+M0030,Brave Mirror,Marathi,Documentary|History,1994,5.1,A talented outsider works hard to achieve a dream against difficult odds.
+M0031,Golden Season,Tamil,Drama|Sports,2022,6.8,A musician searches for inspiration and discovers an unexpected connection.
+M0032,Secret Signal,Tamil,Mystery,1989,7.5,A team prepares for an important competition while overcoming personal setbacks.
+M0033,Forgotten Code,Hindi,Drama|Comedy,2011,7.8,"An ambitious artist learns the value of trust, patience, and second chances."
+M0034,Secret Path,Malayalam,Crime|Fantasy,2001,6.3,A team prepares for an important competition while overcoming personal setbacks.
+M0035,Eternal Memory,Kannada,Action,2014,7.6,"An ambitious artist learns the value of trust, patience, and second chances."
+M0036,Last Kingdom,Telugu,Thriller|Family,1989,9.1,A detective follows a series of clues to reveal the truth behind a puzzling case.
+M0037,Eternal Signal,Marathi,War|Action,2020,5.7,A team prepares for an important competition while overcoming personal setbacks.
+M0038,Crimson Echo,Hindi,Horror|Adventure,2023,5.2,A detective follows a series of clues to reveal the truth behind a puzzling case.
+M0039,Rising Mirror,Marathi,Drama|Comedy,2025,6.5,A quiet journey becomes an adventure filled with surprising discoveries.
+M0040,Golden Promise,Kannada,Horror|Mystery,2013,7.2,Two people from different worlds form a friendship that transforms their communities.
+M0041,Wild Promise,Hindi,Thriller,2019,4.2,A detective follows a series of clues to reveal the truth behind a puzzling case.
+M0042,Shining City,English,Thriller|Drama|Adventure,2008,9.2,A traveller returns home and must make peace with a difficult chapter of the past.
+M0043,Golden Destiny,Telugu,Romance|Family,2020,9.1,Two people from different worlds form a friendship that transforms their communities.
+M0044,Final Dream,Telugu,Mystery|Documentary,1986,5.0,A musician searches for inspiration and discovers an unexpected connection.
+M0045,Distant Revenge,Telugu,Mystery|Romance,2009,9.1,A group of friends sets out to protect a natural landmark from being destroyed.
+M0046,Beyond Legacy,Telugu,Family|Adventure|Fantasy,1999,4.1,A talented outsider works hard to achieve a dream against difficult odds.
+M0047,Brave Path,Malayalam,Horror,2007,7.7,Two people from different worlds form a friendship that transforms their communities.
+M0048,Wild Path,Tamil,Horror,1996,7.4,A quiet journey becomes an adventure filled with surprising discoveries.
+M0049,Golden Echo,Bengali,Crime|Documentary,2023,9.7,An unlikely group joins forces to solve a mystery in their small town.
+M0050,Brave Season,Telugu,Drama|Documentary,1985,7.0,A traveller returns home and must make peace with a difficult chapter of the past.
+M0051,Wild River,Kannada,Comedy|Crime|War,1992,8.2,A quiet journey becomes an adventure filled with surprising discoveries.
+M0052,Secret Storm,Bengali,Animation|Adventure,2020,4.7,Two people from different worlds form a friendship that transforms their communities.
+M0053,Brave Signal,Malayalam,Sports|Action|Adventure,2003,5.2,A traveller returns home and must make peace with a difficult chapter of the past.
+M0054,Shining Mountain,Kannada,Musical|Sports|Sci-Fi,2017,6.7,A musician searches for inspiration and discovers an unexpected connection.
+M0055,Broken Kingdom,Malayalam,Comedy|Fantasy,2004,5.3,A talented outsider works hard to achieve a dream against difficult odds.
+M0056,Midnight Promise,Tamil,History|Comedy,2014,6.4,A team prepares for an important competition while overcoming personal setbacks.
+M0057,Shining River,Bengali,Animation|Fantasy|Thriller,2026,8.0,A musician searches for inspiration and discovers an unexpected connection.
+M0058,Last Revenge,Telugu,War|Musical,1988,7.2,A musician searches for inspiration and discovers an unexpected connection.
+M0059,Last Memory,English,War|Crime|Musical,2024,8.7,A musician searches for inspiration and discovers an unexpected connection.
+M0060,Secret Revenge,Marathi,History|Musical,2001,8.4,A group of friends sets out to protect a natural landmark from being destroyed.
+M0061,Crimson Warrior,Marathi,Horror|Musical,1989,8.1,A talented outsider works hard to achieve a dream against difficult odds.
+M0062,Crimson Path,Kannada,Thriller,1994,5.3,A historian discovers an old record that connects the present to a forgotten past.
+M0063,Midnight River,Hindi,Documentary|Crime|Musical,2011,4.4,A group of friends sets out to protect a natural landmark from being destroyed.
+M0064,Blue Code,Tamil,History|Action|Family,2004,8.4,A group of friends sets out to protect a natural landmark from being destroyed.
+M0065,Blue City,Telugu,Fantasy|Horror|Documentary,2016,4.2,A detective follows a series of clues to reveal the truth behind a puzzling case.
+M0066,Final City,Tamil,Action|Comedy|Documentary,1993,9.0,A family faces unexpected challenges while trying to protect its long-held traditions.
+M0067,Golden Mirror,Bengali,Sci-Fi|Musical,2005,6.0,A musician searches for inspiration and discovers an unexpected connection.
+M0068,Blue Mirror,Hindi,Action|Drama|Family,1999,7.8,A traveller returns home and must make peace with a difficult chapter of the past.
+M0069,Forgotten River,Tamil,Fantasy|Thriller,2015,7.9,"An ambitious artist learns the value of trust, patience, and second chances."
+M0070,Rising Memory,Malayalam,Mystery|Romance,1995,9.6,An unlikely group joins forces to solve a mystery in their small town.
+M0071,Shining Promise,Malayalam,Animation|Sci-Fi|Comedy,2022,8.0,A team prepares for an important competition while overcoming personal setbacks.
+M0072,Forgotten Echo,Malayalam,Drama,2007,7.1,A team prepares for an important competition while overcoming personal setbacks.
+M0073,Lost Kingdom,Kannada,Documentary,2016,4.6,A detective follows a series of clues to reveal the truth behind a puzzling case.
+M0074,Blue Signal,Malayalam,Musical|Documentary|Horror,2005,8.9,A group of friends sets out to protect a natural landmark from being destroyed.
+M0075,Hidden Mirror,Marathi,Musical|Animation,2006,4.2,A group of friends sets out to protect a natural landmark from being destroyed.
+M0076,Distant Signal,Marathi,Family|Horror,2006,5.6,"An ambitious artist learns the value of trust, patience, and second chances."
+M0077,Silent Warrior,Telugu,Fantasy,2011,6.8,A traveller returns home and must make peace with a difficult chapter of the past.
+M0078,Forgotten Light,Marathi,Action|Comedy|Adventure,1999,6.3,A talented outsider works hard to achieve a dream against difficult odds.
+M0079,Eternal Season,Kannada,Sports|War|Family,2012,9.8,A village comes together when an unexpected event threatens its peaceful life.
+M0080,Distant Destiny,Marathi,Adventure|Horror,1999,4.7,A talented outsider works hard to achieve a dream against difficult odds.
+M0081,Distant Echo,English,Sci-Fi|History,2002,8.2,A traveller returns home and must make peace with a difficult chapter of the past.
+M0082,Secret Mountain,Malayalam,Sci-Fi,2003,5.3,A family faces unexpected challenges while trying to protect its long-held traditions.
+M0083,Eternal Promise,English,Drama|Sports,2020,5.7,A family faces unexpected challenges while trying to protect its long-held traditions.
+M0084,Beyond Echo,Tamil,History|Sports,2013,6.0,A determined young person uncovers a secret that changes the course of their life.
+M0085,Crimson Light,Hindi,Animation,2016,4.4,A team prepares for an important competition while overcoming personal setbacks.
+M0086,Golden Dream,English,Comedy|Fantasy,1992,7.2,Two people from different worlds form a friendship that transforms their communities.
+M0087,Final Mountain,Telugu,Musical|Sports|Adventure,2022,9.7,A quiet journey becomes an adventure filled with surprising discoveries.
+M0088,Golden Mountain,Hindi,Sci-Fi|Horror,1990,4.9,A family faces unexpected challenges while trying to protect its long-held traditions.
+M0089,Broken Promise,Bengali,History|Adventure|Drama,1999,5.7,A quiet journey becomes an adventure filled with surprising discoveries.
+M0090,Shadow Kingdom,Telugu,Sci-Fi|Documentary,1992,7.2,A team prepares for an important competition while overcoming personal setbacks.
+M0091,Midnight Mirror,English,Drama,1995,8.6,"An ambitious artist learns the value of trust, patience, and second chances."
+M0092,Shining Storm,Marathi,Musical,2004,8.1,A quiet journey becomes an adventure filled with surprising discoveries.
+M0093,Secret City,Marathi,Comedy|Drama|Documentary,2005,7.5,A determined young person uncovers a secret that changes the course of their life.
+M0094,Hidden Legacy,Tamil,Drama|Mystery,2015,7.0,"A future society must find a way to balance technology, freedom, and humanity."
+M0095,Crimson Signal,Bengali,Comedy|History|Family,2011,5.9,A team prepares for an important competition while overcoming personal setbacks.
+M0096,Last Signal,Kannada,History|Adventure|Animation,2020,4.2,An unlikely group joins forces to solve a mystery in their small town.
+M0097,Distant Mirror,Kannada,Animation,2017,8.8,A determined young person uncovers a secret that changes the course of their life.
+M0098,Wild Memory,Bengali,Sci-Fi,2018,6.1,A traveller returns home and must make peace with a difficult chapter of the past.
+M0099,Beyond Memory,Tamil,Horror|Thriller,2003,6.5,A historian discovers an old record that connects the present to a forgotten past.
+M0100,Silent Mountain,Telugu,Adventure|Action,2020,6.4,A talented outsider works hard to achieve a dream against difficult odds.
+M0101,Beyond Storm,Malayalam,History|Sports|Fantasy,2014,7.2,Two people from different worlds form a friendship that transforms their communities.
+M0102,Rising Mountain,English,Horror,2011,6.0,A traveller returns home and must make peace with a difficult chapter of the past.
+M0103,Secret Mirror,Tamil,Adventure|History,1994,6.6,"A future society must find a way to balance technology, freedom, and humanity."
+M0104,Lost Path,Bengali,Crime|Sci-Fi|Fantasy,2021,6.2,A group of friends sets out to protect a natural landmark from being destroyed.
+M0105,Blue Journey,Kannada,Animation|Sports|Thriller,2016,9.6,A family faces unexpected challenges while trying to protect its long-held traditions.
+M0106,Secret Season,Kannada,Musical,1991,7.1,"A future society must find a way to balance technology, freedom, and humanity."
+M0107,Silent Dream,Bengali,Comedy|History,2001,6.0,A historian discovers an old record that connects the present to a forgotten past.
+M0108,Distant City,Bengali,History|Drama,2024,4.4,A team prepares for an important competition while overcoming personal setbacks.
+M0109,Hidden Revenge,Hindi,Musical,1995,8.0,A musician searches for inspiration and discovers an unexpected connection.
+M0110,Silent Journey,Kannada,Adventure,2007,6.2,A family faces unexpected challenges while trying to protect its long-held traditions.
+M0111,Forgotten Warrior,Bengali,Mystery|Sports,1990,7.5,Two people from different worlds form a friendship that transforms their communities.
+M0112,Final Legacy,Marathi,Fantasy|Musical,2025,5.5,A quiet journey becomes an adventure filled with surprising discoveries.
+M0113,Silent Memory,Malayalam,Comedy|Musical,2007,9.7,A quiet journey becomes an adventure filled with surprising discoveries.
+M0114,Shadow Storm,Telugu,History|Romance|Fantasy,2009,7.3,"An ambitious artist learns the value of trust, patience, and second chances."
+M0115,Eternal Storm,Tamil,Horror|Action|Drama,2023,8.3,A group of friends sets out to protect a natural landmark from being destroyed.
+M0116,Final Destiny,Telugu,Horror|Thriller,2025,4.6,A team prepares for an important competition while overcoming personal setbacks.
+M0117,Golden Storm,Marathi,Family,1993,4.5,A quiet journey becomes an adventure filled with surprising discoveries.
+M0118,Broken River,English,War|Sports,2002,8.8,A quiet journey becomes an adventure filled with surprising discoveries.
+M0119,Midnight Legacy,Bengali,Comedy|Animation,1985,5.5,An unlikely group joins forces to solve a mystery in their small town.
+M0120,Shadow Destiny,Malayalam,Family|Romance|Fantasy,2015,4.1,A musician searches for inspiration and discovers an unexpected connection.
+M0121,Eternal Revenge,Hindi,Drama|Sports,2004,9.8,An unlikely group joins forces to solve a mystery in their small town.
+M0122,Brave Memory,Kannada,Thriller|Documentary|Romance,2016,7.6,A quiet journey becomes an adventure filled with surprising discoveries.
+M0123,Shadow Legacy,Kannada,Family,2019,9.2,A team prepares for an important competition while overcoming personal setbacks.
+M0124,Lost Journey,Bengali,Sci-Fi|Romance,2014,4.5,A talented outsider works hard to achieve a dream against difficult odds.
+M0125,Golden Path,Telugu,Sci-Fi|Comedy,2020,5.2,A talented outsider works hard to achieve a dream against difficult odds.
+M0126,Forgotten Path,English,Horror,1994,9.7,A village comes together when an unexpected event threatens its peaceful life.
+M0127,Lost Legacy,Kannada,Mystery,2001,4.3,A historian discovers an old record that connects the present to a forgotten past.
+M0128,Blue Warrior,Hindi,History,2013,8.5,A village comes together when an unexpected event threatens its peaceful life.
+M0129,Shining Echo,Marathi,Drama|War,2004,6.7,A determined young person uncovers a secret that changes the course of their life.
+M0130,Golden Light,Bengali,Romance|History|Musical,1989,9.2,A detective follows a series of clues to reveal the truth behind a puzzling case.
+M0131,Hidden Dream,Malayalam,Animation|War,2003,6.6,"An ambitious artist learns the value of trust, patience, and second chances."
+M0132,Blue Echo,Hindi,Documentary|Musical,1999,6.4,A group of friends sets out to protect a natural landmark from being destroyed.
+M0133,Shadow Code,Bengali,Crime,2012,5.8,A quiet journey becomes an adventure filled with surprising discoveries.
+M0134,Lost Dream,Marathi,Comedy,1990,4.5,An unlikely group joins forces to solve a mystery in their small town.
+M0135,Wild Journey,Kannada,Documentary,2007,9.1,A traveller returns home and must make peace with a difficult chapter of the past.
+M0136,Eternal Mountain,Malayalam,Romance|War,1998,4.9,"A future society must find a way to balance technology, freedom, and humanity."
+M0137,Lost City,Kannada,Horror,2021,5.3,Two people from different worlds form a friendship that transforms their communities.
+M0138,Wild Mountain,Tamil,Action|Mystery,2002,8.1,A quiet journey becomes an adventure filled with surprising discoveries.
+M0139,Silent Signal,English,Comedy|Thriller|Action,1990,8.3,A talented outsider works hard to achieve a dream against difficult odds.
+M0140,Brave Revenge,Marathi,Mystery|Family,2004,8.2,A traveller returns home and must make peace with a difficult chapter of the past.
+M0141,Hidden Journey,English,Drama|Comedy,2002,6.6,Two people from different worlds form a friendship that transforms their communities.
+M0142,Beyond Mountain,Marathi,Horror|Sci-Fi|Romance,2007,6.5,A quiet journey becomes an adventure filled with surprising discoveries.
+M0143,Shining Light,Malayalam,Fantasy,2010,9.7,A determined young person uncovers a secret that changes the course of their life.
+M0144,Silent River,Malayalam,Thriller|Horror,2003,5.9,A determined young person uncovers a secret that changes the course of their life.
+M0145,Beyond Revenge,English,Animation|Fantasy,2017,7.2,A team prepares for an important competition while overcoming personal setbacks.
+M0146,Brave Journey,Bengali,Musical,1989,9.0,"An ambitious artist learns the value of trust, patience, and second chances."
+M0147,Blue Season,Bengali,Adventure|Romance|Animation,1986,9.6,A family faces unexpected challenges while trying to protect its long-held traditions.
+M0148,Final Memory,Kannada,Documentary,1991,5.4,"An ambitious artist learns the value of trust, patience, and second chances."
+M0149,Brave Warrior,Hindi,Adventure|Crime|Fantasy,2006,8.5,An unlikely group joins forces to solve a mystery in their small town.
+M0150,Secret Echo,Telugu,Family|Thriller,2000,4.6,A quiet journey becomes an adventure filled with surprising discoveries.
+M0151,Rising Signal,English,Mystery,2025,6.9,A traveller returns home and must make peace with a difficult chapter of the past.
+M0152,Shadow Season,Kannada,Thriller|Musical,1989,6.7,A team prepares for an important competition while overcoming personal setbacks.
+M0153,Eternal Mirror,Tamil,War|Comedy,2004,6.7,A determined young person uncovers a secret that changes the course of their life.
+M0154,Hidden Mountain,Bengali,Sports|Drama|Musical,2021,7.8,A detective follows a series of clues to reveal the truth behind a puzzling case.
+M0155,Final Light,English,Musical,1991,8.7,A group of friends sets out to protect a natural landmark from being destroyed.
+M0156,Golden Legacy,Marathi,War|Sports|Mystery,2008,6.2,A quiet journey becomes an adventure filled with surprising discoveries.
+M0157,Distant Mountain,Tamil,Comedy|Crime,1991,7.2,Two people from different worlds form a friendship that transforms their communities.
+M0158,Shining Dream,Kannada,Animation|Thriller,2023,8.1,An unlikely group joins forces to solve a mystery in their small town.
+M0159,Eternal City,Bengali,Thriller|War,1990,7.7,Two people from different worlds form a friendship that transforms their communities.
+M0160,Secret Destiny,Tamil,Adventure|Mystery,1998,6.0,A traveller returns home and must make peace with a difficult chapter of the past.
+M0161,Beyond River,Telugu,Thriller|Comedy,2003,8.9,An unlikely group joins forces to solve a mystery in their small town.
+M0162,Secret Journey,Kannada,Animation|Thriller,1995,5.0,A historian discovers an old record that connects the present to a forgotten past.
+M0163,Final Signal,Marathi,Documentary,2008,7.9,A talented outsider works hard to achieve a dream against difficult odds.
+M0164,Shadow Mountain,Malayalam,Fantasy|Sports|Adventure,2015,9.2,A talented outsider works hard to achieve a dream against difficult odds.
+M0165,Lost Season,Marathi,Adventure|Animation|Documentary,1995,8.7,A traveller returns home and must make peace with a difficult chapter of the past.
+M0166,Crimson Journey,Marathi,Sports|Romance,2018,8.9,A quiet journey becomes an adventure filled with surprising discoveries.
+M0167,Hidden Signal,Malayalam,War|Thriller|Documentary,1990,9.5,A talented outsider works hard to achieve a dream against difficult odds.
+M0168,Silent Revenge,Tamil,War|Family|Fantasy,2009,9.8,A detective follows a series of clues to reveal the truth behind a puzzling case.
+M0169,Forgotten Promise,Kannada,Crime,1994,4.8,A quiet journey becomes an adventure filled with surprising discoveries.
+M0170,Beyond Dream,Marathi,Action|Comedy|Sports,2001,5.3,A family faces unexpected challenges while trying to protect its long-held traditions.
+M0171,Forgotten Storm,Hindi,Fantasy,2011,7.7,"An ambitious artist learns the value of trust, patience, and second chances."
+M0172,Last Light,Tamil,Thriller|Adventure,2012,4.0,A detective follows a series of clues to reveal the truth behind a puzzling case.
+M0173,Forgotten Season,Bengali,Comedy|War,2008,4.4,A village comes together when an unexpected event threatens its peaceful life.
+M0174,Silent Code,Marathi,Animation,2008,5.5,A determined young person uncovers a secret that changes the course of their life.
+M0175,Last Season,Kannada,Drama|Family,2019,6.0,A team prepares for an important competition while overcoming personal setbacks.
+M0176,Broken Memory,Marathi,Thriller|Comedy,2014,4.2,A talented outsider works hard to achieve a dream against difficult odds.
+M0177,Golden River,Tamil,Adventure|War,2010,9.7,A village comes together when an unexpected event threatens its peaceful life.
+M0178,Beyond Mirror,Tamil,Adventure|Family,1988,9.0,A detective follows a series of clues to reveal the truth behind a puzzling case.
+M0179,Lost Revenge,Bengali,Animation|Crime|Mystery,2016,8.0,A detective follows a series of clues to reveal the truth behind a puzzling case.
+M0180,Wild Storm,Kannada,Comedy,2005,7.8,A quiet journey becomes an adventure filled with surprising discoveries.
+M0181,Shadow Journey,Kannada,Horror|Drama|Comedy,2025,6.4,A village comes together when an unexpected event threatens its peaceful life.
+M0182,Midnight Mountain,Marathi,Thriller,1989,5.4,A team prepares for an important competition while overcoming personal setbacks.
+M0183,Midnight Memory,Kannada,Musical|Comedy,2021,4.8,A detective follows a series of clues to reveal the truth behind a puzzling case.
+M0184,Crimson Legacy,Hindi,Mystery,2016,7.0,A musician searches for inspiration and discovers an unexpected connection.
+M0185,Wild Echo,Malayalam,Musical|Sci-Fi,2024,5.7,A musician searches for inspiration and discovers an unexpected connection.
+M0186,Hidden Path,Kannada,Sports,2019,5.7,A quiet journey becomes an adventure filled with surprising discoveries.
+M0187,Broken Signal,Kannada,Romance|Sci-Fi,1993,5.4,"A future society must find a way to balance technology, freedom, and humanity."
+M0188,Silent Destiny,Kannada,Sports|Thriller|Comedy,1989,5.8,A historian discovers an old record that connects the present to a forgotten past.
+M0189,Beyond Warrior,Bengali,Comedy|Thriller|Crime,2026,4.4,"A future society must find a way to balance technology, freedom, and humanity."
+M0190,Midnight City,English,Documentary|War,1988,8.8,A village comes together when an unexpected event threatens its peaceful life.
+M0191,Midnight Storm,English,Crime|Fantasy,2007,9.5,A village comes together when an unexpected event threatens its peaceful life.
+M0192,Crimson River,Malayalam,Adventure|Comedy,2017,7.7,"An ambitious artist learns the value of trust, patience, and second chances."
+M0193,Broken Mountain,Kannada,Action,1990,4.3,A team prepares for an important competition while overcoming personal setbacks.
+M0194,Shining Mirror,Telugu,Action|History|Adventure,2026,9.5,"A future society must find a way to balance technology, freedom, and humanity."
+M0195,Blue Light,Marathi,Crime|Thriller,2005,9.0,A detective follows a series of clues to reveal the truth behind a puzzling case.
+M0196,Lost Code,English,War|Romance,2005,5.4,An unlikely group joins forces to solve a mystery in their small town.
+M0197,Crimson Memory,Telugu,Romance|Drama,2003,9.5,A group of friends sets out to protect a natural landmark from being destroyed.
+M0198,Final Revenge,Telugu,Crime|Sports,1997,8.4,"A future society must find a way to balance technology, freedom, and humanity."
+M0199,Secret Memory,Marathi,History|Action,1990,9.5,A village comes together when an unexpected event threatens its peaceful life.
+M0200,Rising Season,Kannada,Drama,2003,6.9,A musician searches for inspiration and discovers an unexpected connection.
